@@ -1,7 +1,5 @@
 # 1. 获取源码
-     #git clone --recurse-submodules git@gitlab.greatopensource.com:fantaotao/gd_xdp_project.git
-     目前已支持不依赖于libbpf子模块
-     git clone git@gitlab.greatopensource.com:fantaotao/gd_xdp_project.git
+
 
 # 2.1 安装环境 (ubuntu)
       $ sudo apt install clang llvm libelf-dev libpcap-dev gcc-multilib build-essential
