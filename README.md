@@ -1,4 +1,23 @@
-# 1. 获取源码
+# 1. xdp_project 简介
+
+      基于 **XDP (eBPF) + AF_XDP** 实现的用户态协议栈，并集成了阿里开源的 **xquic**。
+      
+      ## 主要特点
+      
+      - XDP 程序完成包解析、过滤与重定向
+      - 完整的用户态收发路径（UMEM、多队列、TX/RX API）
+      - 支持与 xquic 结合实现高性能 QUIC 传输
+      - 提供测试程序与配置示例
+      
+      ## 相关项目
+      
+      同时开源了自研可靠 UDP 协议：
+      
+      → [QTP - Reliable UDP Transport Protocol](https://github.com/359547629/qtp)
+      
+      ## 仓库地址
+      
+      https://github.com/359547629/xdp_project
 
 
 # 2.1 安装环境 (ubuntu)
